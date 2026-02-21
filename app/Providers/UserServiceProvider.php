@@ -19,19 +19,13 @@ class UserServiceProvider extends ServiceProvider
         $this->app->singleton(UserService::class, function($app){
             $users = [
                 [
+                    'id' => 1,
                     'name' => 'Monkey D. Luffy',
                     'gender' => 'Male'
                 ],
                 [
+                    'id' => 2,
                     'name' => 'Cat Burglar Nami',
-                    'gender' => 'Female'
-                ],
-                [
-                    'name' => 'Roronoa Zoro',
-                    'gender' => 'Male'
-                ],
-                [
-                    'name' => 'Nico Robin',
                     'gender' => 'Female'
                 ]
             ];
